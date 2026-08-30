@@ -1,0 +1,12 @@
+# Run these commands from the project root.
+
+git init
+git status
+git add .
+git commit -m "Complete AI ML Data Science internship project"
+git branch -M main
+
+# Replace with your own GitHub repository URL.
+git remote add origin YOUR_GITHUB_REPOSITORY_URL
+
+git push -u origin main
